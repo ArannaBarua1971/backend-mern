@@ -1,0 +1,16 @@
+{
+  "name": "express01",
+  "version": "1.0.0",
+  "description": "express 01",
+  "license": "ISC",
+  "author": "aranna",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
